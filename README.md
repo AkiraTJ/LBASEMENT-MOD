@@ -1,16 +1,14 @@
-# LBASEMENT MOD · Friends playtest 01
+# LBASEMENT MOD · Friends playtest 02
 
-**[Download the full Windows game with the mod installed](https://github.com/AkiraTJ/LBASEMENT-MOD/releases/download/playtest-01/LBASEMENT-MOD-Windows-playtest-01.zip)**
+**[Download the gesture patch](https://github.com/AkiraTJ/LBASEMENT-MOD/releases/download/playtest-02/LBASEMENT-gestures-02.zip)**
 
-1. Right-click the downloaded ZIP and choose **Extract All**.
-2. Open the extracted **LBASEMENT MOD** folder.
-3. Double-click **Funkin.exe** and choose **Freeplay** as Boyfriend.
+Already playing? Close the game, extract the patch, and copy its **mods** folder into the folder containing **Funkin.exe**. Merge folders and replace the 16 matching files. Start the game again.
 
-Keep the files together. The Windows ZIP includes Friday Night Funkin’ v0.8.6 and the mod. Game settings and progress may be shared with other native FNF installations on your PC.
+First time playing? Get the [official Windows game](https://ninja-muffin24.itch.io/funkin) and the [playtest 01 mod](https://github.com/AkiraTJ/LBASEMENT-MOD/releases/download/playtest-01/LBASEMENT-MOD-playtest-01.zip). Extract both. Place **duet** inside the game's **mods** folder, then apply the patch above. This mod targets native Friday Night Funkin’ v0.8.6.
 
-This is a private test snapshot. Please keep it within the group. The [original game](https://ninja-muffin24.itch.io/funkin) and its [assets](https://github.com/FunkinCrew/funkin.assets/blob/main/LICENSE.md) belong to The Funkin’ Crew Inc.
+## What changed
 
-Already have the game? You can [download just the mod](https://github.com/AkiraTJ/LBASEMENT-MOD/releases/download/playtest-01/LBASEMENT-MOD-playtest-01.zip) and put the extracted **duet** folder inside **mods**. GitHub’s automatic source archives contain only this guide.
+Shrimp and Fzz keep the peace sign. Akira points and pumps his fist, and his beanie outfit gets a glasses adjustment. Bghrira blows a kiss, Na3Na3i gives a thumbs-up and MV offers a fist bump across all three outfits. The patch includes character graphics and animation maps only. All song charts are unchanged.
 
 ## Try the charts
 
@@ -25,4 +23,3 @@ Press **V** in Freeplay for the roster. **Q** switches sides, arrows move, **E**
 Include the song, difficulty, timestamp and what felt off. Mention whether the notes felt early, late, repetitive or uncomfortable to play. A short clip helps.
 
 Please keep this build within the playtest group.
-
