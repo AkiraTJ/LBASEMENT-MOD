@@ -1,14 +1,17 @@
-# LBASEMENT MOD · Friends playtest 02
+# LBASEMENT MOD · Friends playtest 03
 
-**[Download the gesture patch](https://github.com/AkiraTJ/LBASEMENT-MOD/releases/download/playtest-02/LBASEMENT-gestures-02.zip)**
+**[Download the complete mod for Windows](https://github.com/AkiraTJ/LBASEMENT-MOD/releases/download/playtest-03/LBASEMENT-MOD-playtest-03.zip)**
 
-Already playing? Close the game, extract the patch, and copy its **mods** folder into the folder containing **Funkin.exe**. Merge folders and replace the 16 matching files. Start the game again.
+This ZIP includes all characters, outfits, stages, Bibich Mode, the latest gestures and all 15 custom charts. No earlier playtest or patch is required.
 
-First time playing? Get the [official Windows game](https://ninja-muffin24.itch.io/funkin) and the [playtest 01 mod](https://github.com/AkiraTJ/LBASEMENT-MOD/releases/download/playtest-01/LBASEMENT-MOD-playtest-01.zip). Extract both. Place **duet** inside the game's **mods** folder, then apply the patch above. This mod targets native Friday Night Funkin’ v0.8.6.
+1. Install the [official Friday Night Funkin’ desktop game](https://ninja-muffin24.itch.io/funkin) if needed. This mod targets the native Windows game v0.8.6.
+2. Close the game and extract **LBASEMENT-MOD-playtest-03.zip**. Use the download above, since GitHub’s source archives lack the full mod.
+3. If you have an older **duet** folder, move it outside **mods** as a backup. Copy the new **duet** folder into **mods** beside **Funkin.exe**.
+4. Check that **mods/duet/_polymod_meta.json** exists. Launch **Funkin.exe** and open **Freeplay** as Boyfriend.
 
 ## What changed
 
-Shrimp and Fzz keep the peace sign. Akira points and pumps his fist, and his beanie outfit gets a glasses adjustment. Bghrira blows a kiss, Na3Na3i gives a thumbs-up and MV offers a fist bump across all three outfits. The patch includes character graphics and animation maps only. All song charts are unchanged.
+Shrimp and Fzz keep the peace sign. Akira points and pumps his fist, and his beanie outfit gets a glasses adjustment. Bghrira blows a kiss, Na3Na3i gives a thumbs-up and MV offers a fist bump across all three outfits. The three custom songs retain all five difficulties. M.I.L.F keeps its original difficulty options.
 
 ## Try the charts
 
